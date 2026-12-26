@@ -32,6 +32,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .tombol{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border-radius:99px;background:#fff;color:var(--tinta);font-weight:650;font-size:18px;text-decoration:none;transition:transform .15s}
 .tombol:hover{transform:translateY(-2px)}.tombol:active{transform:scale(.98)}
 .tombol.gelap{background:var(--tinta);color:#fff}
+.tombol.garis{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.aksi{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}#ambil .aksi{justify-content:center}
 .layar{border-radius:28px;overflow:hidden;background:#222;aspect-ratio:9/16;border:6px solid #fff}
 .layar video,.layar canvas{width:100%;height:100%;object-fit:cover}
 
@@ -42,7 +44,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .merek img{width:34px;height:34px;border-radius:9px}
 nav .kanan{display:flex;gap:26px;font-weight:550;font-size:16px}nav .kanan a{text-decoration:none;padding-block:10px}nav .kanan a:hover{text-decoration:underline;text-underline-offset:5px}
 .muka{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,5vw,72px);align-items:center;padding-block:28px 72px}
-.muka .tombol{margin-top:32px}.kecil{font-size:15px;margin-top:14px}
+.kecil{font-size:15px;margin-top:14px}
 .panggung{display:grid;grid-template-columns:minmax(0,1fr) 54px;gap:16px;justify-self:center;width:min(100%,404px);position:relative}
 .ide{grid-column:1/-1;display:flex;align-items:center;gap:12px;min-height:64px;padding:8px 8px 8px 24px;border-radius:99px;background:#fff;color:var(--tinta);font-weight:550}
 .ide span:first-child{flex:1}.ide i{display:inline-block;width:2px;height:1.2em;margin-left:2px;vertical-align:-.2em;background:var(--biru);animation:kedip 1s steps(2) infinite}
@@ -112,8 +114,7 @@ summary::-webkit-details-marker{display:none}summary::after{content:'+';font:500
 details p{padding-bottom:22px;color:var(--abu);max-width:62ch}
 
 #ambil{background:var(--biru);color:#fff;text-align:center}
-#ambil h2{font-size:clamp(42px,6.6vw,84px)}#ambil .antar{margin-inline:auto}#ambil .tombol{margin-top:34px}
-.coba{margin-top:26px}.coba a{font-weight:650;white-space:nowrap}#info{margin-top:10px;min-height:1.6em;font-weight:550}
+#ambil h2{font-size:clamp(42px,6.6vw,84px)}#ambil .antar{margin-inline:auto}
 footer{background:var(--tinta);color:#fff;padding-block:36px;font-size:15px}
 footer .isi{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}footer p{color:#c3c7d1;max-width:62ch}
 
@@ -140,8 +141,8 @@ nav .kanan a:not(:last-child){display:none}
     <div>
       <h1>Bikin channel YouTube Shorts semudah ini.</h1>
       <p class="antar">Tulis satu kalimat ide. Claude membuat naskah, dunia 3D, dan videonya di komputermu. Kamu tinggal setuju atau minta revisi.</p>
-      <a class="tombol" href="https://lynk.id/akhmadsuhardian/nle7qxnxy8j1/checkout" target="_blank" rel="noopener">Beli sekarang, Rp99.000</a>
-      <p class="kecil">Untuk Mac. Windows masih tahap uji. Perlu langganan Claude Pro. <a href="#ambil">Mau coba dulu?</a></p>
+      <div class="aksi"><a class="tombol" href="https://lynk.id/akhmadsuhardian/nle7qxnxy8j1/checkout" target="_blank" rel="noopener">Beli sekarang, Rp99.000</a><a class="tombol garis" href="https://lynk.id/akhmadsuhardian/vqx8w4l3pl4p/checkout" target="_blank" rel="noopener">Coba gratis</a></div>
+      <p class="kecil">Untuk Mac. Windows masih tahap uji. Perlu langganan Claude Pro.</p>
     </div>
     <div class="panggung">
       <div class="ide"><span><span id="ketik">mesin seberat 13.000 ton</span><i></i></span>
@@ -221,7 +222,7 @@ nav .kanan a:not(:last-child){display:none}
       <tr><th scope="row">YouTube</th><td>Unggah sendiri</td><td>Jadwal otomatis (tahap uji)</td></tr>
     </tbody>
   </table>
-  <a class="tombol gelap" style="margin-top:36px" href="https://lynk.id/akhmadsuhardian/nle7qxnxy8j1/checkout" target="_blank" rel="noopener">Beli versi penuh, Rp99.000</a>
+  <div class="aksi"><a class="tombol gelap" href="https://lynk.id/akhmadsuhardian/nle7qxnxy8j1/checkout" target="_blank" rel="noopener">Beli versi penuh, Rp99.000</a><a class="tombol garis" href="https://lynk.id/akhmadsuhardian/vqx8w4l3pl4p/checkout" target="_blank" rel="noopener">Coba gratis</a></div>
 </div></section>
 
 <section class="pita" id="mulai"><div class="isi">
@@ -252,10 +253,8 @@ nav .kanan a:not(:last-child){display:none}
 
 <section class="pita" id="ambil"><div class="isi">
   <h2>Mulai dari satu ide.</h2>
-  <p class="antar">Versi penuh Rp99.000, dibayar lewat Lynk.id.</p>
-  <a class="tombol" href="https://lynk.id/akhmadsuhardian/nle7qxnxy8j1/checkout" target="_blank" rel="noopener">Beli sekarang, Rp99.000</a>
-  <p class="coba">Mau coba gratis dulu? Kirim “MAU” lewat DM Threads. <a id="dm" href="#ambil">Salin pesan DM</a></p>
-  <p id="info" aria-live="polite"></p>
+  <p class="antar">Coba dulu satu video, atau langsung pakai kelima gayanya.</p>
+  <div class="aksi"><a class="tombol" href="https://lynk.id/akhmadsuhardian/nle7qxnxy8j1/checkout" target="_blank" rel="noopener">Beli sekarang, Rp99.000</a><a class="tombol garis" href="https://lynk.id/akhmadsuhardian/vqx8w4l3pl4p/checkout" target="_blank" rel="noopener">Coba gratis</a></div>
 </div></section>
 
 <footer><div class="isi"><a class="merek" href="#buka"><img src="media/ikon.png" alt="">AnimatedShorts</a>
@@ -263,9 +262,6 @@ nav .kanan a:not(:last-child){display:none}
 
 <script>
 {
-// ISI NAMA AKUN THREADS DI SINI, tanpa @. Selama kosong, tombolnya hanya menyalin pesan.
-const THREADS = '';
-
 const GAYA = [
   ['mesin-3d','Mesin 3D','#0a63e6','mesin seberat 13.000 ton','Mesin atau bangunan raksasa dalam satu gerakan kamera drone.'],
   ['keluarga-3d','Keluarga 3D','#c23c26','siapa yang makan kue terakhir?','Percakapan lucu di rumah dengan tokoh berkepala besar.'],
@@ -339,14 +335,6 @@ $('kirim').onclick = () => {
 const mataDemo = new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); else if (!dipilih && !diam) mainkan(v); }, { threshold: .3 });
 mataDemo.observe($('kanvas'));
 
-// Ajakan
-const PESAN = 'MAU. Kirim versi coba AnimatedShorts, ya.';
-if (THREADS) { $('dm').href = 'https://www.threads.com/@' + THREADS; $('dm').textContent = 'Buka @' + THREADS + ' di Threads'; }
-else $('dm').onclick = async (e) => {
-  e.preventDefault();
-  try { await navigator.clipboard.writeText(PESAN); $('info').textContent = 'Tersalin. Tempel di DM Threads kami.'; }
-  catch { $('info').textContent = 'Tulis pesan ini di DM Threads kami: ' + PESAN; }
-};
 }
 </script>
 </body>
